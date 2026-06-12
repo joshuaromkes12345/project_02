@@ -1,0 +1,132 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("Afbeeldingen/hometrainers.jpg");
+    background-repeat:no-repeat;
+    background-position: center;
+    background-size: contain;  
+    background-color: black;  
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #33FF00;
+    display: flex;
+    align-items: center;      
+    justify-content: center;  
+    border-bottom: 3px solid rgb(0, 0, 0);
+    margin-bottom: 250px;
+}
+
+header img {
+    position: absolute;
+    left: 20px;
+    top: 7px;
+}
+
+.dropbtn {
+    background-color: #FF9900;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    padding: 3px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: absolute;
+    right: 105px;
+    /* position: relative; */
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 5px 5px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #FF9900;
+}
+
+header #inloggen {
+    position: absolute;
+    right: 20px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+}
+header #inloggen:hover {
+    background-color: gray;
+    text-decoration: underline;
+}
+
+#info {
+    display: grid;
+    place-items: center;
+    margin-bottom: 100px;
+}
+
+.contact {
+    font-size: xx-large;
+    text-align: center;
+    background-color: #FF9900;
+    padding: 50px;
+    border-radius: 10px;
+    width: 500px;
+}
+
+@media (max-width: 756px) {
+    .contact {
+        padding: 30px;
+        font-size:x-large;
+        width: 400px;
+    }
+
+    #info {
+        margin-bottom: 50px;
+    }
+
+    footer p {
+        margin: 0;
+        padding: 5px 0;
+        text-align: center;
+    }
+}
+
+footer {
+    margin: 0;
+    background-color: #33FF00;
+    border-top: solid 2px black;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+}
+
+footer p {
+    text-align: center;
+}

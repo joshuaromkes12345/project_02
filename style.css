@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("Afbeeldingen/halters.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: #33FF00;
+    display: flex;
+    align-items: center;      
+    justify-content: center;  
+    border-bottom: 3px solid black;
+}
+
+header img {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+}
+
+header #inloggen {
+    position: absolute;
+    right: 20px;
+    background-color: white;
+    padding: 8px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+}
+header #inloggen:hover {
+    background-color: gray;
+    text-decoration: underline;
+}
+
+#knoppen {  
+    display: flex;               
+    justify-content: center;     
+    align-items: center;         
+    gap: 20px;
+    height: 75vh;
+}
+
+@media (max-width: 756px) {
+    #knoppen {
+        margin-top: 200px;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 5rem;
+    }
+
+    .knop {
+        width: 125px;
+        font-size: larger;
+        max-width: 125px;
+    }
+
+    footer p {
+        margin: 0;
+        padding: 5px 0;
+        text-align: center;
+    }
+}
+
+.knop {
+    text-decoration: none;
+    color:black;
+    padding: 75px;
+    background-color: #FF9900;
+    border-radius: 24px;
+    border: 3px black solid;
+    font-size:xx-large;
+}
+.knop:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin: 0;
+    background-color: #33FF00;
+    border-top: solid 2px black;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+}
+
+footer p {
+    text-align: center;
+}
+
+footer a {
+    color: #000;
+    text-decoration: none;
+}

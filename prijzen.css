@@ -1,0 +1,141 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+header {
+    display: flex;
+    align-items: center;      
+    justify-content: center; 
+    background-color: #33FF00; 
+    border-bottom: 3px solid black;
+}
+
+header img {
+    position: absolute;
+    left: 20px;
+    top: 7px;
+}
+
+
+.dropbtn {
+    background-color: #FF9900;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    padding: 3px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: absolute;
+    right: 105px;
+    /* position: relative; */
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 5px 5px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #FF9900;
+}
+
+header #inloggen {
+    position: absolute;
+    right: 20px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+    z-index: 10;
+}
+header #inloggen:hover {
+    background-color: gray;
+    text-decoration: underline;
+}
+
+.tekst {
+    background-color: #FF9900;
+    padding: 1rem;
+    border-radius: 20px;   
+}
+
+#tekst1 { 
+    max-width: 600px;
+}
+
+#tekst2 {
+    max-width: 900px;
+}
+
+#tekst1, #tekst2 {
+    margin: 2rem auto; 
+}
+
+.tekst h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.afbeeldingen {
+    display: flex;
+    justify-content: center;
+    gap: 3rem; 
+    margin: 2rem auto;
+}
+
+@media (max-width: 756px) {
+    .afbeeldingen {
+        gap: 1rem;
+    }
+    footer p {
+        margin: 0;
+        padding: 5px 0;
+        text-align: center;
+    }
+}
+
+.afbeeldingen img {
+    border-radius: 20px;
+}
+
+footer {
+    margin: 0;
+    background-color: #33FF00;
+    border-top: solid 3px black;
+    position:relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding-bottom: 0.1rem;
+    
+}
+
+footer p {
+    text-align: center;
+}
