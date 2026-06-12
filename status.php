@@ -9,29 +9,6 @@ if (!isset($_SESSION["ingelogd"])) {
 
 $status = require "status_data.php";
 
-// if (!isset($_SESSION["status"])) {
-//     $_SESSION["status"] = [
-//         "groen" => [
-//             "loopband_1",
-//             "loopband_2",
-//             "loopband_3",
-//             "smith_machine",
-//             "Spinner",
-//             "CrossTrainer",
-//             "RoeiSimulator_1",
-//             "RoeiSimulator_2",
-//             "loopband_4",
-//             "loopband_5"
-//         ],
-//         "geel" => [
-
-//         ],
-//         "rood" => [
-
-//         ]
-//     ];
-// }
-
 if (isset($_POST["toevoegen"], $_POST["nieuw"])) {
     $nieuw = trim($_POST["nieuw"]);
 
